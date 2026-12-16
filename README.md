@@ -206,6 +206,12 @@ The Python backend passes this token to the .NET API when creating or cancelling
 
 ## 🏗️ System Architecture
 
+### Agentic workflow
+
+![RentHub agentic workflow: intent detection routes each message to search, booking, order cancellation, questions or greetings](docs/images/agentic_workflow.png)
+
+### Service layout
+
 ```
 ┌─────────────────────────────────────────────────┐
 │          Browser / Any HTTP Client              │
