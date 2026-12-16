@@ -15,8 +15,19 @@
 
 ---
 
+## 🌐 Try It Live
+
+**👉 [https://remunerative-alita-nonfluent.ngrok-free.dev](https://remunerative-alita-nonfluent.ngrok-free.dev)**
+
+Open the link and chat in Arabic or English: search for products, ask for recommendations, and log in to book or cancel a rental.
+
+> ⚠️ The demo runs on the team's machine and is published through ngrok, so it is online only while that machine is running it (see [Running the Application](#-running-the-application)). If the page does not load, the server is off.
+
+---
+
 ## 📋 Table of Contents
 
+- [Try It Live](#-try-it-live)
 - [Overview](#-overview)
 - [Agentic Booking System](#-agentic-booking-system)
 - [Order Cancellation](#-order-cancellation)
@@ -457,8 +468,15 @@ pip install -r requirements.txt
 Create a `.env` file in the project root:
 
 ```env
-# Groq API Key
-GROQ_API_KEY=gsk_xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+# LLM provider (gemini or groq)
+LLM_PROVIDER=gemini
+GOOGLE_API_KEY=your_google_api_key
+GROQ_API_KEY=gsk_xxxxxxxxxxxxxxxxxxxxxxxxxxxx   # Groq provider / evaluation judge
+
+# Langfuse tracing (optional, off while empty)
+LANGFUSE_PUBLIC_KEY=
+LANGFUSE_SECRET_KEY=
+LANGFUSE_BASE_URL=https://cloud.langfuse.com
 
 # SQL Server connection
 DB_SERVER=your-server.database.windows.net
@@ -473,17 +491,39 @@ DOTNET_API_BASE=http://rentalplatform.runasp.net
 DOTNET_API_TIMEOUT=10
 ```
 
-### 3. Start the Server
+---
 
-```bash
-python -m uvicorn main:app --reload --host 127.0.0.1 --port 8000
+## 🚀 Running the Application
+
+### 1. Run the AI on your machine
+
+From the project root (with `.env` filled in):
+
+```powershell
+python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
-### 4. Open in Browser
+The API is now at `http://127.0.0.1:8000` (interactive API docs: `http://127.0.0.1:8000/docs`).
 
+### 2. Publish it with ngrok
+
+Install ngrok once and connect it to your account (token from [dashboard.ngrok.com](https://dashboard.ngrok.com/get-started/your-authtoken)):
+
+```powershell
+ngrok config add-authtoken YOUR_NGROK_AUTHTOKEN
 ```
-http://127.0.0.1:8000
+
+Then, **in a second terminal**, while the server from step 1 is running:
+
+```powershell
+ngrok http 8000 --domain=remunerative-alita-nonfluent.ngrok-free.dev
 ```
+
+The app is now live at **https://remunerative-alita-nonfluent.ngrok-free.dev** for anyone with the link. Keep both terminals open: closing either one takes the demo offline.
+
+> 💡 The frontend sends its requests to this ngrok address (`API_BASE` in `frontend/app.js`), so the chat page needs ngrok running even when you open it from `http://127.0.0.1:8000`.
+>
+> The static domain belongs to the team's ngrok account. On another account, run `ngrok http 8000` (or use your own static domain) and put the new address in `API_BASE` in `frontend/app.js`.
 
 ---
 
