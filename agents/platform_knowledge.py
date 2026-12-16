@@ -2,6 +2,7 @@ import os
 from pathlib import Path
 from dotenv import load_dotenv
 from agents.llm_config import FAST_MODEL, make_llm
+from observability.tracing import run_config
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import JsonOutputParser, StrOutputParser
 
@@ -134,7 +135,7 @@ def answer_platform_question(query: str, chat_history: list = None) -> str:
     If the query is in English (detected via characters), translates the answer to English.
     """
     try:
-        match_res = _match_chain.invoke({"faq_list": _faq_list_str(), "user_query": query})
+        match_res = _match_chain.invoke({"faq_list": _faq_list_str(), "user_query": query}, config=run_config("platform_faq_match"))
     except Exception as e:
         print(f"[PlatformKnowledge] Matching Error: {e}")
         match_res = None
@@ -146,7 +147,7 @@ def answer_platform_question(query: str, chat_history: list = None) -> str:
     answer = matched_item["answer"]
     if not _is_arabic(query):
         try:
-            return _translate_chain.invoke({"text": answer}).strip()
+            return _translate_chain.invoke({"text": answer}, config=run_config("platform_faq_translate")).strip()
         except Exception as e:
             print(f"[PlatformKnowledge] Translation Error: {e}")
             return answer  # Fallback to Arabic answer if translation fails
@@ -156,7 +157,7 @@ def answer_platform_question(query: str, chat_history: list = None) -> str:
 async def aanswer_platform_question(query: str, chat_history: list = None) -> str:
     """Async version for the chat pipeline: frees the event loop while Groq answers."""
     try:
-        match_res = await _match_chain.ainvoke({"faq_list": _faq_list_str(), "user_query": query})
+        match_res = await _match_chain.ainvoke({"faq_list": _faq_list_str(), "user_query": query}, config=run_config("platform_faq_match"))
     except Exception as e:
         print(f"[PlatformKnowledge] Matching Error: {e}")
         match_res = None
@@ -168,7 +169,7 @@ async def aanswer_platform_question(query: str, chat_history: list = None) -> st
     answer = matched_item["answer"]
     if not _is_arabic(query):
         try:
-            return (await _translate_chain.ainvoke({"text": answer})).strip()
+            return (await _translate_chain.ainvoke({"text": answer}, config=run_config("platform_faq_translate"))).strip()
         except Exception as e:
             print(f"[PlatformKnowledge] Translation Error: {e}")
             return answer

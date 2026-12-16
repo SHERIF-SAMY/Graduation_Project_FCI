@@ -32,7 +32,17 @@ def _is_arabic(text: str) -> bool:
         return False
     return any('\u0600' <= c <= '\u06FF' for c in text)
 
-app = FastAPI(title="AI Rental Marketplace Assistant", version="1.0.0")
+from contextlib import asynccontextmanager
+from observability import tracing
+
+
+@asynccontextmanager
+async def lifespan(app):
+    yield
+    tracing.flush()  # send the last buffered Langfuse spans before the process exits
+
+
+app = FastAPI(title="AI Rental Marketplace Assistant", version="1.0.0", lifespan=lifespan)
 
 # Force browsers to always fetch fresh static files (fixes ngrok cache issues)
 @app.middleware("http")

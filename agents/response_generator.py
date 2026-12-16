@@ -4,6 +4,7 @@ from decimal import Decimal
 from pathlib import Path
 from dotenv import load_dotenv
 from agents.llm_config import SMART_MODEL, make_llm
+from observability.tracing import run_config
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.output_parsers import StrOutputParser
 
@@ -76,7 +77,7 @@ def generate_response(
     Injects conversation history into the prompt via MessagesPlaceholder.
     """
     try:
-        return _chain.invoke(_build_inputs(query, intent, ranked_products, chat_history))
+        return _chain.invoke(_build_inputs(query, intent, ranked_products, chat_history), config=run_config("response_generator"))
     except Exception as e:
         print(f"[ResponseGenerator] Error: {e}")
         return "Sorry, I had an error generating my response."
@@ -90,7 +91,7 @@ async def agenerate_response(
 ) -> str:
     """Async version for the chat pipeline: frees the event loop while Groq answers."""
     try:
-        return await _chain.ainvoke(_build_inputs(query, intent, ranked_products, chat_history))
+        return await _chain.ainvoke(_build_inputs(query, intent, ranked_products, chat_history), config=run_config("response_generator"))
     except Exception as e:
         print(f"[ResponseGenerator] Error: {e}")
         return "Sorry, I had an error generating my response."

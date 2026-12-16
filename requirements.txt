@@ -12,4 +12,4 @@ langchain-google-genai
 langchain-community
 langchain-core
 httpx
-
+langfuse>=5.3,<6

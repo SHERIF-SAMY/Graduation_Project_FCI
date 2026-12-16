@@ -2,6 +2,7 @@ import os
 from pathlib import Path
 from dotenv import load_dotenv
 from agents.llm_config import FAST_MODEL, make_llm
+from observability.tracing import run_config
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import JsonOutputParser
 
@@ -32,7 +33,7 @@ def classify_intent(query: str, booking_state: str = "IDLE") -> dict:
         result = _chain.invoke({
             "user_query": query,
             "booking_state": booking_state
-        })
+        }, config=run_config("intent_agent"))
         return result if isinstance(result, dict) else {"intent": "search", "confidence": 0.5}
     except Exception as e:
         print(f"[IntentAgent] Error: {e}")
@@ -46,7 +47,7 @@ async def aclassify_intent(query: str, booking_state: str = "IDLE") -> dict:
         result = await _chain.ainvoke({
             "user_query": query,
             "booking_state": booking_state
-        })
+        }, config=run_config("intent_agent"))
         return result if isinstance(result, dict) else {"intent": "search", "confidence": 0.5}
     except Exception as e:
         print(f"[IntentAgent] Error: {e}")

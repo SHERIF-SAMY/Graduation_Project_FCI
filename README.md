@@ -595,7 +595,12 @@ The system maintains **per-session state** for both conversation history and boo
 
 | Variable | Description | Example |
 |---|---|---|
-| `GROQ_API_KEY` | Groq Cloud API key | `gsk_xxx...` |
+| `LLM_PROVIDER` | `gemini` (default) or `groq` | `gemini` |
+| `GOOGLE_API_KEY` | Google Gemini API key | `AIza...` |
+| `GROQ_API_KEY` | Groq Cloud API key (Groq provider, evaluation judge) | `gsk_xxx...` |
+| `LANGFUSE_PUBLIC_KEY` / `LANGFUSE_SECRET_KEY` | Langfuse project keys. Tracing is off while empty | `pk-lf-...` / `sk-lf-...` |
+| `LANGFUSE_BASE_URL` | Langfuse server (EU / US cloud or self-hosted) | `https://cloud.langfuse.com` |
+| `LANGFUSE_TRACING_ENVIRONMENT` | Environment label on traces | `development` |
 | `DB_SERVER` | SQL Server hostname | `db46830.public.databaseasp.net` |
 | `DB_PORT` | SQL Server port | `1433` |
 | `DB_USER` | Database username | `db46830` |
@@ -604,6 +609,14 @@ The system maintains **per-session state** for both conversation history and boo
 | `DB_DRIVER` | ODBC Driver name | `ODBC Driver 17 for SQL Server` |
 | `DOTNET_API_BASE` | .NET API base URL | `http://rentalplatform.runasp.net` |
 | `DOTNET_API_TIMEOUT` | HTTP timeout (seconds) | `10` |
+
+### Tracing with Langfuse
+
+With the two Langfuse keys set, every `/chat` message becomes one trace (`chat_request`), grouped by
+`session_id` and `user_id`, with its steps nested inside: `intent_agent`, `entity_extractor`,
+`db_search`, `booking_flow`, `response_generator` / `platform_faq_*`, each with its LLM call
+(prompt, output, tokens, latency). The auth token is never sent: functions that receive it are
+traced with `capture_input=False` (`tests/test_tracing.py` checks this). Code: `observability/tracing.py`.
 
 ---
 

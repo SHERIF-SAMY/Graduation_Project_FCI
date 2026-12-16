@@ -16,13 +16,43 @@ from memory.session_store import (
 )
 from agents.rental_booking_agent import handle_booking_flow
 from agents.platform_knowledge import aanswer_platform_question
+from observability.tracing import observe, span, trace_attributes, update_current
 
 # Intents that should trigger a product search in the database
 SEARCH_INTENTS = {"search", "filter", "recommend"}
 BOOKING_INTENTS = {"book_initiate", "book_continue", "book_confirm", "book_cancel", "view_orders"}
 
 
+# capture_input=False: the arguments include the user's auth token, which must not leave the server
+@observe(name="chat_request", capture_input=False, capture_output=False)
 async def run_chat_pipeline(query: str, session_id: str = "default", user_id: str = None, auth_token: str = None) -> dict:
+    """One Langfuse trace per message (when tracing is configured), grouped by session and user."""
+    with trace_attributes(session_id=session_id, user_id=user_id):
+        update_current(input={"query": query})
+        result = await _run_chat_pipeline(query, session_id, user_id, auth_token)
+        update_current(
+            output={"answer": result.get("answer")},
+            metadata={"intent": result.get("intent"), "cached": result.get("cached"),
+                      "products": len(result.get("products") or [])},
+        )
+        return result
+
+
+async def _search_products(entities: dict) -> list:
+    """SQL search + ranking, traced as its own step."""
+    with span("db_search", input={"entities": entities}) as s:
+        sql_query, sql_params = build_sql(entities)
+        try:
+            raw_products = await asyncio.to_thread(execute_query, sql_query, sql_params)
+        except Exception as e:
+            print(f"[Orchestrator] SQL Error: {e}")
+            raw_products = []
+        ranked = rank_products(raw_products, entities)
+        s.update(output={"rows": len(raw_products), "top": [p.get("Name") for p in ranked[:5]]})
+        return ranked
+
+
+async def _run_chat_pipeline(query: str, session_id: str, user_id: str, auth_token: str) -> dict:
     start_time = time.perf_counter()
 
     # 1. Retrieve conversation history for this session (needed for context-aware cache key)
@@ -77,12 +107,7 @@ async def run_chat_pipeline(query: str, session_id: str = "default", user_id: st
             if stored_products:
                 ranked_products = stored_products
             else:
-                sql_query, sql_params = build_sql(entities)
-                try:
-                    raw_products = await asyncio.to_thread(execute_query, sql_query, sql_params)
-                except Exception as e:
-                    raw_products = []
-                ranked_products = rank_products(raw_products, entities)
+                ranked_products = await _search_products(entities)
         else:
             ranked_products = [] # Context already holds product, or we don't need a DB search
 
@@ -119,13 +144,7 @@ async def run_chat_pipeline(query: str, session_id: str = "default", user_id: st
         ranked_products = []
         final_answer = await aanswer_platform_question(query, chat_history=chat_history)
     elif intent in SEARCH_INTENTS:
-        sql_query, sql_params = build_sql(entities)
-        try:
-            raw_products = await asyncio.to_thread(execute_query, sql_query, sql_params)
-        except Exception as e:
-            print(f"[Orchestrator] SQL Error: {e}")
-            raw_products = []
-        ranked_products = rank_products(raw_products, entities)
+        ranked_products = await _search_products(entities)
         save_last_products(session_id, ranked_products)
         final_answer = await agenerate_response(query, intent, ranked_products, chat_history=chat_history)
     else:

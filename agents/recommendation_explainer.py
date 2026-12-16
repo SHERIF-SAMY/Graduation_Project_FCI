@@ -4,6 +4,7 @@ import asyncio
 from pathlib import Path
 from dotenv import load_dotenv
 from agents.llm_config import SMART_MODEL, make_llm
+from observability.tracing import run_config
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from recommendation.models import UserProfile
@@ -51,7 +52,7 @@ def _sync_explain(profile: UserProfile, products: list[dict], rec_type: str) -> 
             "products_with_reasons": "\n".join(product_summaries) or "No products",
             "recommendation_type": rec_type,
             "language_hint": "ar" if profile.preferred_language == "ar" else "en"
-        })
+        }, config=run_config("recommendation_explainer"))
     except Exception as e:
         print(f"[RecommendationExplainer] Sync LLM failed: {e}")
         return _fallback_message(profile.preferred_language)

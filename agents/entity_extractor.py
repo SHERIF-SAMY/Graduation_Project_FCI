@@ -2,6 +2,7 @@ import os
 from pathlib import Path
 from dotenv import load_dotenv
 from agents.llm_config import FAST_MODEL, make_llm
+from observability.tracing import run_config
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.output_parsers import JsonOutputParser
 
@@ -45,7 +46,7 @@ def extract_entities(query: str, chat_history: list = None) -> dict:
         result = _chain.invoke({
             "user_query": query,
             "chat_history": chat_history or [],
-        })
+        }, config=run_config("entity_extractor"))
         return result if isinstance(result, dict) else {}
     except Exception as e:
         print(f"[EntityExtractor] Error: {e}")
@@ -58,7 +59,7 @@ async def aextract_entities(query: str, chat_history: list = None) -> dict:
         result = await _chain.ainvoke({
             "user_query": query,
             "chat_history": chat_history or [],
-        })
+        }, config=run_config("entity_extractor"))
         return result if isinstance(result, dict) else {}
     except Exception as e:
         print(f"[EntityExtractor] Error: {e}")

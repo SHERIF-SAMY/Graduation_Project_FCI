@@ -2,6 +2,7 @@ from memory.session_store import get_booking_context, update_booking_context, re
 import asyncio
 from agents.booking_entity_extractor import aextract_booking_entities
 from agents.net_api_proxy import create_rental_order, cancel_rental_order
+from observability.tracing import observe
 from sql.executor import execute_query
 import re
 
@@ -16,6 +17,8 @@ def _detect_lang(text: str) -> str:
 def _msg(ar: str, en: str, lang: str) -> str:
     return en if lang == "en" else ar
 
+# capture_input=False: the arguments include the auth token
+@observe(name="booking_flow", capture_input=False)
 async def handle_booking_flow(
     session_id: str, 
     user_query: str, 

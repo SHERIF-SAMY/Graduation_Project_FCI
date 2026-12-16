@@ -3,6 +3,7 @@ from datetime import date
 from pathlib import Path
 from dotenv import load_dotenv
 from agents.llm_config import FAST_MODEL, make_llm
+from observability.tracing import run_config
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.output_parsers import JsonOutputParser
 
@@ -43,7 +44,7 @@ def extract_booking_entities(query: str, chat_history: list = None) -> dict:
             "user_query": query,
             "today": today_str,
             "chat_history": chat_history or [],
-        })
+        }, config=run_config("booking_entity_extractor"))
         return result if isinstance(result, dict) else {}
     except Exception as e:
         print(f"[BookingEntityExtractor] Error: {e}")
@@ -57,7 +58,7 @@ async def aextract_booking_entities(query: str, chat_history: list = None) -> di
             "user_query": query,
             "today": date.today().isoformat(),
             "chat_history": chat_history or [],
-        })
+        }, config=run_config("booking_entity_extractor"))
         return result if isinstance(result, dict) else {}
     except Exception as e:
         print(f"[BookingEntityExtractor] Error: {e}")
