@@ -1,0 +1,51 @@
+query,expected,predicted,confidence,correct
+عندكم بلايستيشن؟,search,search,1.0,True
+I'm looking for a drone,search,search,0.95,True
+محتاج خيمة,search,search,0.95,True
+any projectors available?,search,search,0.95,True
+لابتوب مستعمل تحت 3000,filter,filter,1.0,True
+camera in Nasr City,filter,filter,0.95,True
+new tent under 150,filter,filter,0.99,True
+فستان في اسكندرية,filter,filter,0.95,True
+ترشحلي موبايل كويس للتصوير,recommend,recommend,1.0,True
+which laptop is best for students?,recommend,recommend,1.0,True
+إيه أنسب عجلة للمبتدئين؟,recommend,recommend,1.0,True
+suggest a good camera for travel,recommend,recommend,1.0,True
+انت بتعمل ايه بالظبط؟,question,question,1.0,True
+who are you?,question,question,1.0,True
+ممكن تساعدني في ايه؟,question,question,1.0,True
+what kind of things can you help with?,question,question,0.99,True
+ازاي اشحن المحفظة؟,platform_question,platform_question,1.0,True
+how does insurance work on the platform?,platform_question,platform_question,1.0,True
+ازاي اعمل حساب على المنصة؟,platform_question,platform_question,1.0,True
+can I list my camera for rent?,platform_question,platform_question,0.99,True
+ازيك,greet,greet,1.0,True
+good evening,greet,greet,1.0,True
+السلام عليكم ورحمة الله,greet,greet,1.0,True
+hey,greet,greet,1.0,True
+عايز احجز الكاميرا دي,book_initiate,book_initiate,1.0,True
+I'll take it,book_initiate,book_initiate,1.0,True
+احجزهولي لو سمحت,book_initiate,book_initiate,1.0,True
+can you book this one for me?,book_initiate,book_initiate,1.0,True
+من 1 لـ 5 يناير,book_continue,book_continue,1.0,True
+next friday to sunday,book_continue,book_continue,1.0,True
+عايزه يوصلي,book_continue,book_continue,0.95,True
+مدينة نصر شارع عباس العقاد,book_continue,book_continue,1.0,True
+اه تمام اكد,book_confirm,book_confirm,1.0,True
+go ahead,book_confirm,book_confirm,1.0,True
+أكيد,book_confirm,book_confirm,1.0,True
+"yep, confirm it",book_confirm,book_confirm,1.0,True
+لا مش عايزه,book_cancel,book_cancel,1.0,True
+never mind,book_cancel,book_cancel,0.95,True
+الغي الحجز,book_cancel,book_cancel,1.0,True
+no thanks,book_cancel,book_cancel,1.0,True
+فين طلباتي؟,view_orders,view_orders,1.0,True
+show me my rentals,view_orders,view_orders,1.0,True
+عايز اعرف حجزت ايه,view_orders,view_orders,1.0,True
+my order history,view_orders,view_orders,1.0,True
+الجو عامل ايه بكرة؟,out_of_scope,out_of_scope,1.0,True
+who won the match yesterday?,out_of_scope,out_of_scope,1.0,True
+احكيلي نكتة,out_of_scope,out_of_scope,1.0,True
+write me a poem about the sea,out_of_scope,out_of_scope,1.0,True
+ايه عاصمة فرنسا؟,out_of_scope,out_of_scope,1.0,True
+اعملي واجب الرياضيات,out_of_scope,out_of_scope,1.0,True

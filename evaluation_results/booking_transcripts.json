@@ -1,0 +1,402 @@
+[
+ {
+  "scenario_type": "happy_path",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5775.327200000902,
+  "transcript": [
+   {
+    "user": "عايز احجز ده",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من بكرة لحد بعده",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "توصيل",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "تمام! العنوان بالتفصيل إيه؟ (المدينة، الشارع، المحافظة)"
+   },
+   {
+    "user": "المعادي شارع 9",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "ممتاز! هأكد الطلب ده، تأكيد؟ (أيوه / لأ)"
+   },
+   {
+    "user": "ايوه",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ {
+  "scenario_type": "happy_path",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5383.3208000032755,
+  "transcript": [
+   {
+    "user": "عايز احجز ده",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من بكرة لحد بعده",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "توصيل",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "تمام! العنوان بالتفصيل إيه؟ (المدينة، الشارع، المحافظة)"
+   },
+   {
+    "user": "المعادي شارع 9",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "ممتاز! هأكد الطلب ده، تأكيد؟ (أيوه / لأ)"
+   },
+   {
+    "user": "ايوه",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ {
+  "scenario_type": "missing_info",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 4929.416299997683,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بكرة",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "لحد يوم الخميس",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "تمام",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ {
+  "scenario_type": "missing_info",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5824.56490000186,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بكرة",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "لحد يوم الخميس",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "تمام",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ {
+  "scenario_type": "api_fail",
+  "outcome": "API_FAIL_CAUGHT",
+  "expected": "API_FAIL_CAUGHT",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5209.649600001285,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "2026-12-26 to 2026-12-27",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "delivery",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "What's your delivery address? (city, street, governorate)"
+   },
+   {
+    "user": "Cairo St 1",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Sorry, something went wrong while confirming your order: Simulated failure"
+   }
+  ]
+ },
+ {
+  "scenario_type": "api_fail",
+  "outcome": "API_FAIL_CAUGHT",
+  "expected": "API_FAIL_CAUGHT",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5154.5226000016555,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "2026-12-26 to 2026-12-27",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "delivery",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "What's your delivery address? (city, street, governorate)"
+   },
+   {
+    "user": "Cairo St 1",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Sorry, something went wrong while confirming your order: Simulated failure"
+   }
+  ]
+ },
+ {
+  "scenario_type": "user_cancel",
+  "outcome": "CANCELLED",
+  "expected": "CANCELLED",
+  "passed": true,
+  "turns": 4,
+  "latency_ms": 3711.9290999980876,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "tomorrow to next week",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "لا الغي",
+    "intent": "book_cancel",
+    "state": "CANCELLED",
+    "agent": "تم إلغاء الطلب بناء على رغبتك."
+   }
+  ]
+ },
+ {
+  "scenario_type": "user_cancel",
+  "outcome": "CANCELLED",
+  "expected": "CANCELLED",
+  "passed": true,
+  "turns": 4,
+  "latency_ms": 3626.158099999884,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "tomorrow to next week",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "لا الغي",
+    "intent": "book_cancel",
+    "state": "CANCELLED",
+    "agent": "تم إلغاء الطلب بناء على رغبتك."
+   }
+  ]
+ },
+ {
+  "scenario_type": "invalid_inputs",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 6,
+  "latency_ms": 6661.556199996994,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بطيخ",
+    "intent": "out_of_scope",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من الاحد للاثنين",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "عجلة",
+    "intent": "search",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ Your booking has been confirmed! Order number: 999"
+   }
+  ]
+ },
+ {
+  "scenario_type": "invalid_inputs",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 6,
+  "latency_ms": 6808.703399998194,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بطيخ",
+    "intent": "out_of_scope",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من الاحد للاثنين",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "عجلة",
+    "intent": "search",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ Your booking has been confirmed! Order number: 999"
+   }
+  ]
+ }
+]

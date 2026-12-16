@@ -1,0 +1,11 @@
+query,exp_name_keyword,pred_name_keyword,match_name_keyword,exp_brand,pred_brand,match_brand,exp_location,pred_location,match_location,exp_max_price,pred_max_price,match_max_price,exp_condition,pred_condition,match_condition,exp_category,pred_category,match_category
+كرسي مكتب مستعمل,chair,chair,True,,,True,,,True,,,True,Used,Used,True,,,True
+عايز بروجيكتور ابسون,projector,projector,True,Epson,Epson,True,,,True,,,True,,,True,,,True
+gaming laptop under 2000 in heliopolis,laptop,laptop,True,,,True,Heliopolis,Heliopolis,True,2000.0,2000.0,True,,,True,,,True
+دريل بوش جديد,drill,drill,True,Bosch,Bosch,True,,,True,,,True,New,New,True,,,True
+عجلة جبلي في مدينة نصر بأقل من 80,bike,bike,True,,,True,Nasr City,Nasr City,True,80.0,80.0,True,,,True,,,True
+used sony playstation,playstation,playstation,True,Sony,Sony,True,,,True,,,True,Used,Used,True,,,True
+فستان سهرة مستعمل في الزمالك,dress,dress,True,,,True,Zamalek,Zamalek,True,,,True,Used,Used,True,,,True
+عايز لعب,,,True,,,True,,,True,,,True,,,True,الالعاب,الالعاب,True
+كاميرا جو برو,camera,camera,True,GoPro,GoPro,True,,,True,,,True,,,True,,,True
+خلاط مولينكس ب 120,blender,blender,True,Moulinex,Moulinex,True,,,True,120.0,120.0,True,,,True,,,True
