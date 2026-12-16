@@ -252,6 +252,24 @@ async def handle_booking_flow(
         order_id_match = re.search(r'\b(\d+)\b', user_query)
         order_id = int(order_id_match.group(1)) if order_id_match else None
 
+        # "No / cancel" in the middle of a booking means: drop THIS booking.
+        # Without this, it was treated as "cancel one of my past orders" and the
+        # in-progress booking was never cancelled.
+        in_progress_states = ("AWAITING_PRODUCT", "AWAITING_DATES", "AWAITING_DELIVERY_METHOD",
+                              "AWAITING_ADDRESS", "AWAITING_CONFIRMATION")
+        if ctx.state in in_progress_states and not order_id:
+            reset_booking_context(session_id)
+            return {
+                "agent_message": _msg(
+                    "تم إلغاء الطلب بناء على رغبتك.",
+                    "Order cancelled as per your request.",
+                    lang
+                ),
+                "state": "CANCELLED",
+                "order_id": None,
+                "summary": None
+            }
+
         if not auth_token:
             reset_booking_context(session_id)
             return {

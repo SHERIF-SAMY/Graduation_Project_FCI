@@ -47,7 +47,7 @@ def extract_booking_entities(query: str, chat_history: list = None) -> dict:
         return result if isinstance(result, dict) else {}
     except Exception as e:
         print(f"[BookingEntityExtractor] Error: {e}")
-        return {}
+        return {"error": str(e)}
 
 
 async def aextract_booking_entities(query: str, chat_history: list = None) -> dict:
@@ -61,4 +61,4 @@ async def aextract_booking_entities(query: str, chat_history: list = None) -> di
         return result if isinstance(result, dict) else {}
     except Exception as e:
         print(f"[BookingEntityExtractor] Error: {e}")
-        return {}
+        return {"error": str(e)}

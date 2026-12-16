@@ -14,7 +14,8 @@ import os
 import time
 import uuid
 
-os.environ.setdefault("GROQ_API_KEY", "test-key")  # agents build ChatGroq clients at import time
+os.environ.setdefault("GROQ_API_KEY", "test-key")  # agents build LLM clients at import time
+os.environ.setdefault("GOOGLE_API_KEY", "test-key")
 
 import httpx
 import pytest

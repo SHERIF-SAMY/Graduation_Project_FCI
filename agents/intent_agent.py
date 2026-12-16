@@ -36,7 +36,8 @@ def classify_intent(query: str, booking_state: str = "IDLE") -> dict:
         return result if isinstance(result, dict) else {"intent": "search", "confidence": 0.5}
     except Exception as e:
         print(f"[IntentAgent] Error: {e}")
-        return {"intent": "search", "confidence": 0.0}
+        # "error" lets callers (and the evaluation) tell a failed call from a real prediction
+        return {"intent": "search", "confidence": 0.0, "error": str(e)}
 
 
 async def aclassify_intent(query: str, booking_state: str = "IDLE") -> dict:
@@ -49,4 +50,5 @@ async def aclassify_intent(query: str, booking_state: str = "IDLE") -> dict:
         return result if isinstance(result, dict) else {"intent": "search", "confidence": 0.5}
     except Exception as e:
         print(f"[IntentAgent] Error: {e}")
-        return {"intent": "search", "confidence": 0.0}
+        # "error" lets callers (and the evaluation) tell a failed call from a real prediction
+        return {"intent": "search", "confidence": 0.0, "error": str(e)}

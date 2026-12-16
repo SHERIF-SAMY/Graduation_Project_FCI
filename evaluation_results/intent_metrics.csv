@@ -1,35 +1,35 @@
 query,expected,predicted,confidence,correct
 عايز كاميرا,search,search,1.0,True
-I need a laptop,search,search,1.0,True
+I need a laptop,search,search,0.95,True
 في دراجات عندكم؟,search,search,1.0,True
 بنور على لابتوب,search,search,1.0,True
 ايه المنتجات المتاحة عندكم؟,search,search,1.0,True
 ايه المتاح؟,search,search,1.0,True
 ارخص حاجة عندكم,search,search,1.0,True
-looking for a camera,search,search,1.0,True
-do you have bikes?,search,search,1.0,True
-عايز شقة للايجار,search,search,1.0,True
+looking for a camera,search,search,0.95,True
+do you have bikes?,search,search,0.95,True
+عايز شقة للايجار,search,search,0.95,True
 محتاج فستان فرح,search,search,1.0,True
-I want to rent a car,search,search,1.0,True
-show me available monitors,search,search,1.0,True
+I want to rent a car,search,book_initiate,0.95,False
+show me available monitors,search,search,0.95,True
 عندك سماعات؟,search,search,1.0,True
-كاميرات ديجيتال,search,search,1.0,True
+كاميرات ديجيتال,search,search,0.95,True
 كاميرا بأقل من 200 جنيه في المعادي,filter,filter,1.0,True
-laptop under 500,filter,search,1.0,False
-عجلة جديدة ب 100,filter,search,1.0,False
-used bikes in cairo,filter,search,1.0,False
-شقة في الرحاب,filter,search,1.0,False
+laptop under 500,filter,filter,1.0,True
+عجلة جديدة ب 100,filter,filter,0.95,True
+used bikes in cairo,filter,filter,0.95,True
+شقة في الرحاب,filter,filter,0.95,True
 إيه أحسن كاميرا عندكم؟,recommend,recommend,1.0,True
 what do you recommend for gaming?,recommend,recommend,1.0,True
 انصحني بلابتوب للبرمجة,recommend,recommend,1.0,True
-أفضل عجلة للاطفال,recommend,search,1.0,False
-best camera for beginners,recommend,search,1.0,False
+أفضل عجلة للاطفال,recommend,recommend,1.0,True
+best camera for beginners,recommend,recommend,1.0,True
 تقدر تساعدني إزاي؟,question,question,1.0,True
 إيه دورك؟,question,question,1.0,True
 إيه الفيتشرز اللي بتعملها؟,question,question,1.0,True
 what can you do?,question,question,1.0,True
 how can you help me?,question,question,1.0,True
-مين انت؟,question,platform_question,1.0,False
+مين انت؟,question,question,1.0,True
 are you a bot?,question,question,1.0,True
 بتعرف تعمل ايه,question,question,1.0,True
 what are your capabilities?,question,question,1.0,True
@@ -62,50 +62,50 @@ rent this for me,book_initiate,book_initiate,1.0,True
 أجّره,book_initiate,book_initiate,1.0,True
 I want to book it,book_initiate,book_initiate,1.0,True
 book this,book_initiate,book_initiate,1.0,True
-يلا نحجز,book_initiate,book_initiate,1.0,True
+يلا نحجز,book_initiate,book_initiate,0.95,True
 احجز,book_initiate,book_initiate,1.0,True
-تمام احجزه,book_initiate,search,0.0,False
-I'd like to rent it,book_initiate,search,0.0,False
-اعمل اوردر,book_initiate,search,0.0,False
-من 25 يونيو لـ 30 يونيو,book_continue,search,0.0,False
-delivery please,book_continue,search,0.0,False
-المعادي شارع النصر,book_continue,search,0.0,False
-from tomorrow to sunday,book_continue,search,0.0,False
-توصيل,book_continue,search,0.0,False
-pickup,book_continue,search,0.0,False
-استلام,book_continue,search,0.0,False
-cairo,book_continue,search,0.0,False
-شارع 10,book_continue,search,0.0,False
-for 3 days,book_continue,search,0.0,False
-من يوم الاحد للخميس,book_continue,search,0.0,False
-هستلمه بنفسي,book_continue,search,0.0,False
-أيوه,book_confirm,search,0.0,False
-yes,book_confirm,search,0.0,False
-تمام,book_confirm,search,0.0,False
-موافق,book_confirm,search,0.0,False
-confirm,book_confirm,search,0.0,False
-أيوة الغيه,book_confirm,search,0.0,False
-sure,book_confirm,search,0.0,False
-ok,book_confirm,search,0.0,False
-يالا بينا,book_confirm,search,0.0,False
-yes please,book_confirm,search,0.0,False
-لأ,book_cancel,search,0.0,False
-no,book_cancel,search,0.0,False
-cancel,book_cancel,search,0.0,False
-مش عايز,book_cancel,search,0.0,False
-إلغاء,book_cancel,search,0.0,False
-لا متلغيش,book_cancel,search,0.0,False
-stop,book_cancel,search,0.0,False
-I changed my mind,book_cancel,search,0.0,False
-بلاش,book_cancel,search,0.0,False
-لا شكرا,book_cancel,search,0.0,False
-عايز أشوف طلباتي,view_orders,search,0.0,False
-إيه الأوردرات اللي حجزتها؟,view_orders,search,0.0,False
-عرض حجوزاتي الحالية,view_orders,search,0.0,False
-what orders did I rent?,view_orders,search,0.0,False
-my bookings,view_orders,search,0.0,False
-طلباتي,view_orders,search,0.0,False
-show my orders,view_orders,search,0.0,False
-حجوزاتي,view_orders,search,0.0,False
-الاوردرات بتاعتي,view_orders,search,0.0,False
-list my orders,view_orders,search,0.0,False
+تمام احجزه,book_initiate,book_initiate,0.95,True
+I'd like to rent it,book_initiate,book_initiate,1.0,True
+اعمل اوردر,book_initiate,book_initiate,1.0,True
+من 25 يونيو لـ 30 يونيو,book_continue,book_continue,1.0,True
+delivery please,book_continue,book_continue,0.99,True
+المعادي شارع النصر,book_continue,book_continue,0.95,True
+from tomorrow to sunday,book_continue,book_continue,1.0,True
+توصيل,book_continue,book_continue,1.0,True
+pickup,book_continue,book_continue,1.0,True
+استلام,book_continue,book_continue,1.0,True
+cairo,book_continue,book_continue,0.95,True
+شارع 10,book_continue,book_continue,1.0,True
+for 3 days,book_continue,book_continue,1.0,True
+من يوم الاحد للخميس,book_continue,book_continue,1.0,True
+هستلمه بنفسي,book_continue,book_continue,1.0,True
+أيوه,book_confirm,book_confirm,1.0,True
+yes,book_confirm,book_confirm,1.0,True
+تمام,book_confirm,book_confirm,1.0,True
+موافق,book_confirm,book_confirm,1.0,True
+confirm,book_confirm,book_confirm,1.0,True
+أيوة الغيه,book_confirm,book_cancel,1.0,False
+sure,book_confirm,book_confirm,1.0,True
+ok,book_confirm,book_confirm,1.0,True
+يالا بينا,book_confirm,book_confirm,0.98,True
+yes please,book_confirm,book_confirm,1.0,True
+لأ,book_cancel,book_cancel,1.0,True
+no,book_cancel,book_cancel,1.0,True
+cancel,book_cancel,book_cancel,1.0,True
+مش عايز,book_cancel,book_cancel,1.0,True
+إلغاء,book_cancel,book_cancel,1.0,True
+لا متلغيش,book_cancel,book_cancel,1.0,True
+stop,book_cancel,book_cancel,1.0,True
+I changed my mind,book_cancel,book_cancel,1.0,True
+بلاش,book_cancel,book_cancel,1.0,True
+لا شكرا,book_cancel,book_cancel,1.0,True
+عايز أشوف طلباتي,view_orders,view_orders,1.0,True
+إيه الأوردرات اللي حجزتها؟,view_orders,view_orders,1.0,True
+عرض حجوزاتي الحالية,view_orders,view_orders,1.0,True
+what orders did I rent?,view_orders,view_orders,1.0,True
+my bookings,view_orders,view_orders,1.0,True
+طلباتي,view_orders,view_orders,1.0,True
+show my orders,view_orders,view_orders,1.0,True
+حجوزاتي,view_orders,view_orders,1.0,True
+الاوردرات بتاعتي,view_orders,view_orders,1.0,True
+list my orders,view_orders,view_orders,1.0,True

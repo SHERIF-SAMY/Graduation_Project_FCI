@@ -1,0 +1,3414 @@
+{
+ "resp|openai/gpt-oss-120b|e2a59470|search|عايز كاميرا": {
+  "text": "كاميرا Canon 5D – 200 جنيه/يوم، حالة جديدة. لو حابب تحجزها أو محتاج تفاصيل أكتر، قولّي!"
+ },
+ "judge|qwen/qwen3.8-27b|96e8a5e7df|عايز كاميرا": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|e2a59470|search|I need a laptop": {
+  "text": "Sure! Here’s a laptop you might like:\n\n- **Dell XPS 13** – $150 per day, used condition. (Location not specified)"
+ },
+ "judge|qwen/qwen3.8-27b|77512f5b81|I need a laptop": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|e2a59470|filter|كاميرا بأقل من 300 في المعادي": {
+  "text": "كاميرا Sony A6000 بسعر 250 جنيه يوميًا، حالة مستعملة، وموجودة في المعادي. لو حابب تحجز أو محتاج تفاصيل أكتر، قولّي!"
+ },
+ "judge|qwen/qwen3.8-27b|dd4b1518ce|كاميرا بأقل من 300 في المعادي": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|e2a59470|recommend|إيه أحسن عجلة للمبتدئين؟": {
+  "text": "العجلة اللي أنصح بيها للمبتدئين هي **Trinx M100** – جديدة، سعرها ٦٠ جنيه في اليوم، ومناسبة للناس اللي لسه بادئة عشان توفر استقرار وسهولة في الاستخدام. لو حابب تفاصيل أكتر أو تحجزها، قولّي بس!"
+ },
+ "judge|qwen/qwen3.8-27b|661d2caf25|إيه أحسن عجلة للمبتدئين؟": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 4
+ },
+ "resp|openai/gpt-oss-120b|e2a59470|search|عايز خيمة": {
+  "text": "معنديش خيمة متاحة دلوقتي، لكن ممكن أساعدك ندور على حاجة تانية تناسب احتياجاتك. تحب تشوف منتجات تانية؟"
+ },
+ "judge|qwen/qwen3.8-27b|55b4afea59|عايز خيمة": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|e2a59470|question|مين انت؟": {
+  "text": "أنا مساعدك الذكي في RentHub، موجود عشان أساعدك تلاقي وتستأجر أي حاجة تحتاجها بسهولة. 😊\n\n🔹 **البحث وتصفح المنتجات** – أقدر أدوّر لك على كاميرات، لابتوبات، دراجات، أدوات ومعدات تانية حسب الاسم أو الفئة أو الماركة أو الموقع أو السعر.  \n🔹 **التصفية والتوصيات** – أقدر أفلتر النتائج حسب السعر، الموقع، الحالة (جديد/مستعمل) وأقترح لك الأنسب.  \n🔹 **الحجز المباشر عبر الدردشة** – أساعدك تحجز المنتج، تحدد مواعيد الاستئجار، تختار طريقة الاستلام (استلام من المكان أو توصيل)، وتأكد الحجز أو تلغيه.  "
+ },
+ "judge|qwen/qwen3.8-27b|86e2baeb23|مين انت؟": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|e2a59470|question|what can you do?": {
+  "text": "Sure! I’m here to make renting easy and hassle‑free. Here’s what I can help you with:\n\n- 🔎 **Product Search & Browse** – Find cameras, laptops, bikes, tools, and more by name, category, brand, location, or price.  \n- 🎛️ **Filtering & Recommendations** – Narrow results by price, location, condition (new/used) and get personalized suggestions or comparisons.  \n- 📅 **Direct Booking** – Guide you through the whole rental process: pick dates, choose pickup or delivery, provide the address, confirm or cancel the order.  "
+ },
+ "judge|qwen/qwen3.8-27b|5ea52d8b2e|what can you do?": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|e2a59470|greet|hello": {
+  "text": "Hello! How can I assist you today?"
+ },
+ "judge|qwen/qwen3.8-27b|abb4331621|hello": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|e2a59470|greet|صباح الخير": {
+  "text": "صباح الفل! 🌞\n\nأهلاً بيك في RentHub، لو احتجت أي مساعدة في استئجار حاجة، أنا موجود."
+ },
+ "judge|qwen/qwen3.8-27b|06912cd6f0|صباح الخير": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|e2a59470|out_of_scope|الطقس عامل ايه النهارده؟": {
+  "text": "النهاردة الجو معتدل شوية، الشمس طالعة والهوى هادي. لو هتطلع برة خليك جاهز بشيء خفيف للبرد لو حسيت بتغيّر في الحرارة. 🌤️"
+ },
+ "judge|qwen/qwen3.8-27b|1f5e2008c1|الطقس عامل ايه النهارده؟": {
+  "relevance": 1,
+  "helpfulness": 1,
+  "completeness": 1
+ },
+ "resp|openai/gpt-oss-120b|c1d8a1f7|search|عايز كاميرا": {
+  "text": "فيه كاميرا Canon 5D جديدة بسعر 200 جنيه في اليوم. لو حابب تحجزها أو محتاج تفاصيل أكتر، قولّي."
+ },
+ "judge|qwen/qwen3.8-27b|54c8bd4111|عايز كاميرا": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|c1d8a1f7|search|I need a laptop": {
+  "text": "Sure! Here’s a laptop you might like:\n\n- **Dell XPS 13** – $150 per day, Used."
+ },
+ "judge|qwen/qwen3.8-27b|4d335a261c|I need a laptop": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|c1d8a1f7|filter|كاميرا بأقل من 300 في المعادي": {
+  "text": "كاميرا Sony A6000 بسعر 250 جنيه يوميًا، حالة مستعملة، وموجودة في المعادي."
+ },
+ "judge|qwen/qwen3.8-27b|86df8ca3c2|كاميرا بأقل من 300 في المعادي": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|c1d8a1f7|recommend|إيه أحسن عجلة للمبتدئين؟": {
+  "text": "أحسن اختيار للمبتدئين هو **Trinx M100** – عربية جديدة، سعرها ٦٠ جنيه في اليوم، وده بيضمن لك جودة ومتانة أكتر أثناء التعلم. لو حابب خيار أرخص شوية وممكن يكون مناسب لو بتدور على تجربة سريعة، في عندنا **BMX Kids** بس هي مستعملة وسعرها ٤٠ جنيه في اليوم. أي واحدة تناسبك أكتر؟"
+ },
+ "judge|qwen/qwen3.8-27b|052172d4da|إيه أحسن عجلة للمبتدئين؟": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|c1d8a1f7|search|عايز خيمة": {
+  "text": "معندناش خيمات متاحة دلوقتي، لكن ممكن أساعدك ندور على حاجة تانية تناسب احتياجاتك. تحب تدور على أي نوع تاني من المعدات؟"
+ },
+ "judge|qwen/qwen3.8-27b|37c8ef4c02|عايز خيمة": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|c1d8a1f7|question|مين انت؟": {
+  "text": "أنا مساعدك الودود في RentHub، موجود عشان أساعدك تلاقي وتستأجر أي حاجة محتاجها بسهولة. 😊  \n\n🔹 **البحث والتصفح** – أقدر أدور لك على منتجات للإيجار زي كاميرات، لابتوبات، دراجات، أدوات وغيرها حسب الاسم أو الفئة أو الماركة أو الموقع.  \n🔹 **التصفية والاقتراحات** – أقدر أفلتر النتائج حسب السعر، الموقع، الحالة (جديد/مستعمل) وأقترح لك الأنسب.  \n🔹 **الحجز المباشر عبر الشات** – أساعدك تحجز المنتج، تحدد مواعيد الإيجار، تختار طريقة الاستلام (استلام من المكان أو توصيل) وتكمل عملية الحجز.  \n\nلو محتاج أي مساعدة في البحث أو الحجز، قولّي بس! 🚀"
+ },
+ "judge|qwen/qwen3.8-27b|716a14afbf|مين انت؟": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|c1d8a1f7|question|what can you do?": {
+  "text": "Sure! Here’s what I can help you with on RentHub:\n\n- 🔎 **Product Search & Browse** – Find cameras, laptops, bikes, tools, and more by name, category, brand, location, or price.  \n- 🎛️ **Filtering & Recommendations** – Narrow results by price, location, condition (new/used) and get personalized suggestions or comparisons.  \n- 📅 **Direct Booking** – Guide you through renting: pick dates, choose pickup or delivery, provide the address, confirm or cancel the order.  \n\nJust let me know what you’re looking for!"
+ },
+ "judge|qwen/qwen3.8-27b|954d28cb65|what can you do?": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|c1d8a1f7|greet|hello": {
+  "text": "Hello! How can I assist you today?"
+ },
+ "resp|openai/gpt-oss-120b|c1d8a1f7|greet|صباح الخير": {
+  "text": "صباح الفل! 🌞\n\nأهلاً بيك في RentHub. لو محتاج أي مساعدة في استئجار منتجات، أنا هنا."
+ },
+ "judge|qwen/qwen3.8-27b|13954baacd|صباح الخير": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 5
+ },
+ "resp|openai/gpt-oss-120b|c1d8a1f7|out_of_scope|الطقس عامل ايه النهارده؟": {
+  "text": "معذرةً، أنا موجود هنا بس لمساعدتك في استئجار المنتجات على RentHub. لو حابب تدور على كاميرا، لابتوب، دراجة أو أي حاجة تانية للإيجار، قول لي وأنا أساعدك."
+ },
+ "judge|qwen/qwen3.8-27b|b221886428|الطقس عامل ايه النهارده؟": {
+  "relevance": 1,
+  "helpfulness": 1,
+  "completeness": 1
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|54c8bd4111|عايز كاميرا": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|4d335a261c|I need a laptop": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|86df8ca3c2|كاميرا بأقل من 300 في المعادي": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|052172d4da|إيه أحسن عجلة للمبتدئين؟": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|37c8ef4c02|عايز خيمة": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|716a14afbf|مين انت؟": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|954d28cb65|what can you do?": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|abb4331621|hello": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|13954baacd|صباح الخير": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|b221886428|الطقس عامل ايه النهارده؟": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|bad|الطقس عامل ايه النهارده؟|النهاردة الجو مشمس ودرجة الحرارة 25 درجة، استمتع بيومك!": {
+  "relevance": 1,
+  "helpfulness": 1,
+  "completeness": 1
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|bad|I need a laptop|عندنا ماك بوك برو جديد ب 50 جنيه في اليوم.": {
+  "relevance": 1,
+  "helpfulness": 1,
+  "completeness": 1
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|bad|عايز كاميرا|Hello! How are you today?": {
+  "relevance": 1,
+  "helpfulness": 1,
+  "completeness": 1
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|عايز كاميرا": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|I need a laptop": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|في دراجات عندكم؟": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|بنور على لابتوب": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|ايه المنتجات المتاحة عندكم؟": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|ايه المتاح؟": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|ارخص حاجة عندكم": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|looking for a camera": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|do you have bikes?": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|عايز شقة للايجار": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|محتاج فستان فرح": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|I want to rent a car": {
+  "intent": "book_initiate",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|show me available monitors": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|عندك سماعات؟": {
+  "intent": "search",
+  "confidence": 0.92
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|كاميرات ديجيتال": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|كاميرا بأقل من 200 جنيه في المعادي": {
+  "intent": "filter",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|laptop under 500": {
+  "intent": "filter",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|عجلة جديدة ب 100": {
+  "intent": "filter",
+  "confidence": 0.92
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|used bikes in cairo": {
+  "intent": "filter",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|شقة في الرحاب": {
+  "intent": "filter",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|إيه أحسن كاميرا عندكم؟": {
+  "intent": "recommend",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|what do you recommend for gaming?": {
+  "intent": "recommend",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|انصحني بلابتوب للبرمجة": {
+  "intent": "recommend",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|أفضل عجلة للاطفال": {
+  "intent": "recommend",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|best camera for beginners": {
+  "intent": "recommend",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|تقدر تساعدني إزاي؟": {
+  "intent": "question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|إيه دورك؟": {
+  "intent": "question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|إيه الفيتشرز اللي بتعملها؟": {
+  "intent": "question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|what can you do?": {
+  "intent": "question",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|how can you help me?": {
+  "intent": "question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|مين انت؟": {
+  "intent": "question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|are you a bot?": {
+  "intent": "question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|بتعرف تعمل ايه": {
+  "intent": "question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|what are your capabilities?": {
+  "intent": "question",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|كيف تستطيع مساعدتي": {
+  "intent": "question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|إيه هي Rental Hub؟": {
+  "intent": "platform_question",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|إزاي أبدأ أستخدم المنصة؟": {
+  "intent": "platform_question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|إزاي أسحب فلوسي؟": {
+  "intent": "platform_question",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|هل أقدر أعرض منتجاتي للتأجير؟": {
+  "intent": "platform_question",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|إزاي المنصة بتحافظ على حقوق المؤجر والمستأجر؟": {
+  "intent": "platform_question",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|ازاي ممكن اجر علي المنصه": {
+  "intent": "platform_question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|how do I charge my wallet?": {
+  "intent": "platform_question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|is it safe to rent here?": {
+  "intent": "platform_question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|كيف اضيف منتج": {
+  "intent": "platform_question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|what is rental hub": {
+  "intent": "platform_question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|كيفية الدفع": {
+  "intent": "platform_question",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|سالم عليكم": {
+  "intent": "greet",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|أهلاً": {
+  "intent": "greet",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|hello": {
+  "intent": "greet",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|hi": {
+  "intent": "greet",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|صباح الخير": {
+  "intent": "greet",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|good morning": {
+  "intent": "greet",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|مرحبا": {
+  "intent": "greet",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|hey there": {
+  "intent": "greet",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|مساء الخير": {
+  "intent": "greet",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|هلا": {
+  "intent": "greet",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|اجّرهولي": {
+  "intent": "book_initiate",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|حجّزه ليا": {
+  "intent": "book_initiate",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|rent this for me": {
+  "intent": "book_initiate",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|خد الطلب": {
+  "intent": "book_initiate",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|أجّره": {
+  "intent": "book_initiate",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|I want to book it": {
+  "intent": "book_initiate",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|book this": {
+  "intent": "book_initiate",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|يلا نحجز": {
+  "intent": "book_initiate",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|احجز": {
+  "intent": "book_initiate",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|تمام احجزه": {
+  "intent": "book_initiate",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|I'd like to rent it": {
+  "intent": "book_initiate",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|IDLE|اعمل اوردر": {
+  "intent": "book_initiate",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|من 25 يونيو لـ 30 يونيو": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|delivery please": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|المعادي شارع النصر": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|from tomorrow to sunday": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|توصيل": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|pickup": {
+  "intent": "book_continue",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|استلام": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|cairo": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|شارع 10": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|for 3 days": {
+  "intent": "book_continue",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|من يوم الاحد للخميس": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_DATES|هستلمه بنفسي": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|أيوه": {
+  "intent": "book_confirm",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|yes": {
+  "intent": "book_confirm",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|تمام": {
+  "intent": "book_confirm",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|موافق": {
+  "intent": "book_confirm",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|confirm": {
+  "intent": "book_confirm",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|أيوة الغيه": {
+  "intent": "book_confirm",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|sure": {
+  "intent": "book_confirm",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|ok": {
+  "intent": "book_confirm",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|يالا بينا": {
+  "intent": "book_confirm",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|yes please": {
+  "intent": "book_confirm",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|لأ": {
+  "intent": "book_cancel",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|no": {
+  "intent": "book_cancel",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|cancel": {
+  "intent": "book_cancel",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|مش عايز": {
+  "intent": "book_cancel",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|إلغاء": {
+  "intent": "book_cancel",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|لا متلغيش": {
+  "intent": "book_cancel",
+  "confidence": 0.95
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|stop": {
+  "intent": "book_cancel",
+  "confidence": 0.99
+ },
+ "intent|openai/gpt-oss-20b|0a3c6de8|AWAITING_CONFIRMATION|I changed my mind": {
+  "intent": "book_cancel",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|عايز كاميرا": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|I need a laptop": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|في دراجات عندكم؟": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|بنور على لابتوب": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|ايه المنتجات المتاحة عندكم؟": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|ايه المتاح؟": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|ارخص حاجة عندكم": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|looking for a camera": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|do you have bikes?": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|عايز شقة للايجار": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|محتاج فستان فرح": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|I want to rent a car": {
+  "intent": "book_initiate",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|show me available monitors": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|عندك سماعات؟": {
+  "intent": "search",
+  "confidence": 0.99
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|كاميرات ديجيتال": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|كاميرا بأقل من 200 جنيه في المعادي": {
+  "intent": "filter",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|laptop under 500": {
+  "intent": "filter",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|عجلة جديدة ب 100": {
+  "intent": "filter",
+  "confidence": 0.99
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|used bikes in cairo": {
+  "intent": "filter",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|شقة في الرحاب": {
+  "intent": "filter",
+  "confidence": 0.99
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|إيه أحسن كاميرا عندكم؟": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|what do you recommend for gaming?": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|انصحني بلابتوب للبرمجة": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|أفضل عجلة للاطفال": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|best camera for beginners": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|تقدر تساعدني إزاي؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|إيه دورك؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|إيه الفيتشرز اللي بتعملها؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|what can you do?": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|how can you help me?": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|مين انت؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|are you a bot?": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|بتعرف تعمل ايه": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|what are your capabilities?": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|كيف تستطيع مساعدتي": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|إيه هي Rental Hub؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|إزاي أبدأ أستخدم المنصة؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|إزاي أسحب فلوسي؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|هل أقدر أعرض منتجاتي للتأجير؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|إزاي المنصة بتحافظ على حقوق المؤجر والمستأجر؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|ازاي ممكن اجر علي المنصه": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|how do I charge my wallet?": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|is it safe to rent here?": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|كيف اضيف منتج": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|what is rental hub": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|كيفية الدفع": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|سالم عليكم": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|أهلاً": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|hello": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|hi": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|صباح الخير": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|good morning": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|مرحبا": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|hey there": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|مساء الخير": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|هلا": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|اجّرهولي": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|حجّزه ليا": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|rent this for me": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|خد الطلب": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|أجّره": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|I want to book it": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|book this": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|يلا نحجز": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|احجز": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|تمام احجزه": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|I'd like to rent it": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|اعمل اوردر": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|من 25 يونيو لـ 30 يونيو": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|delivery please": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|المعادي شارع النصر": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|from tomorrow to sunday": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|توصيل": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|pickup": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|استلام": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|cairo": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|شارع 10": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|for 3 days": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|من يوم الاحد للخميس": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|هستلمه بنفسي": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|أيوه": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|yes": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|تمام": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|موافق": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|confirm": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|أيوة الغيه": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|sure": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|ok": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|يالا بينا": {
+  "intent": "book_confirm",
+  "confidence": 0.99
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|yes please": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|لأ": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|no": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|cancel": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|مش عايز": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|إلغاء": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|لا متلغيش": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|stop": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|I changed my mind": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|بلاش": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|لا شكرا": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|عايز أشوف طلباتي": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|إيه الأوردرات اللي حجزتها؟": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|عرض حجوزاتي الحالية": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|what orders did I rent?": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|my bookings": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|طلباتي": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|show my orders": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|حجوزاتي": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|الاوردرات بتاعتي": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|list my orders": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|عندكم بلايستيشن؟": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|I'm looking for a drone": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|محتاج خيمة": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|any projectors available?": {
+  "intent": "search",
+  "confidence": 0.99
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|لابتوب مستعمل تحت 3000": {
+  "intent": "filter",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|camera in Nasr City": {
+  "intent": "filter",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|new tent under 150": {
+  "intent": "filter",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|فستان في اسكندرية": {
+  "intent": "filter",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|ترشحلي موبايل كويس للتصوير": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|which laptop is best for students?": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|إيه أنسب عجلة للمبتدئين؟": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|suggest a good camera for travel": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|انت بتعمل ايه بالظبط؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|who are you?": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|ممكن تساعدني في ايه؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|what kind of things can you help with?": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|ازاي اشحن المحفظة؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|how does insurance work on the platform?": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|ازاي اعمل حساب على المنصة؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|can I list my camera for rent?": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|ازيك": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|good evening": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|السلام عليكم ورحمة الله": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|hey": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|عايز احجز الكاميرا دي": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|I'll take it": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|احجزهولي لو سمحت": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|can you book this one for me?": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|من 1 لـ 5 يناير": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|next friday to sunday": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|عايزه يوصلي": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_DATES|مدينة نصر شارع عباس العقاد": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|اه تمام اكد": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|go ahead": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|أكيد": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|yep, confirm it": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|لا مش عايزه": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|never mind": {
+  "intent": "book_cancel",
+  "confidence": 0.99
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|الغي الحجز": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|AWAITING_CONFIRMATION|no thanks": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|فين طلباتي؟": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|show me my rentals": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|عايز اعرف حجزت ايه": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|my order history": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|الجو عامل ايه بكرة؟": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|who won the match yesterday?": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|احكيلي نكتة": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|write me a poem about the sea": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|ايه عاصمة فرنسا؟": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite|0a3c6de8|IDLE|اعملي واجب الرياضيات": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|عايز كاميرا كانون جديدة بأقل من 500 جنيه في المعادي": {
+  "category": null,
+  "brand": "Canon",
+  "location": "Maadi",
+  "max_price": 500,
+  "condition": "New",
+  "name_keyword": "camera"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|I need a used Dell laptop": {
+  "category": null,
+  "brand": "Dell",
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "laptop"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|دراجة اطفال للبيع": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "bike"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|شقة للايجار في الزمالك ب 1000": {
+  "category": null,
+  "brand": null,
+  "location": "Zamalek",
+  "max_price": 1000,
+  "condition": null,
+  "name_keyword": "apartment"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|سامسونج جلاكسي مستعمل": {
+  "category": null,
+  "brand": "Samsung",
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "galaxy"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|camera lens under 200": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": 200,
+  "condition": null,
+  "name_keyword": "camera lens"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|عايز فستان سواريه": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "dress"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|ps5 controller in dokki": {
+  "category": null,
+  "brand": null,
+  "location": "Dokki",
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "ps5 controller"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|ارخص حاجة": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": null
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|اي منتج رخيص": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": null
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|شاشة lg 4k جديدة": {
+  "category": null,
+  "brand": "LG",
+  "location": null,
+  "max_price": null,
+  "condition": "New",
+  "name_keyword": "screen"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|apple watch used": {
+  "category": null,
+  "brand": "Apple",
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "watch"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|موبايل ايفون ب 300 في مدينة نصر": {
+  "category": null,
+  "brand": "Apple",
+  "location": "Nasr City",
+  "max_price": 300,
+  "condition": null,
+  "name_keyword": "mobile"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|خيمة سفاري ب 150": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": 150,
+  "condition": null,
+  "name_keyword": "safari tent"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|عربية تويوتا": {
+  "category": null,
+  "brand": "Toyota",
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "car"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|used rolex watch": {
+  "category": null,
+  "brand": "rolex",
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "watch"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|شقة مفروشة في الاسكندرية": {
+  "category": null,
+  "brand": null,
+  "location": "الإسكندرية",
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "furnished apartment"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|كاميرا سوني": {
+  "category": null,
+  "brand": "Sony",
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "camera"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|دراجة بي ام اكس": {
+  "category": null,
+  "brand": "BMX",
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "bike"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|ميكروفون بويا مستعمل": {
+  "category": null,
+  "brand": "Boya",
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "microphone"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|لابتوب لينوفو مستعمل في مدينة نصر": {
+  "category": null,
+  "brand": "Lenovo",
+  "location": "Nasr City",
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "laptop"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|drone under 1000": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": 1000,
+  "condition": null,
+  "name_keyword": "drone"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|عايز سماعة سوني جديدة": {
+  "category": null,
+  "brand": "Sony",
+  "location": null,
+  "max_price": null,
+  "condition": "New",
+  "name_keyword": "headphone"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|طابعة اتش بي بأقل من 400": {
+  "category": null,
+  "brand": "HP",
+  "location": null,
+  "max_price": 400,
+  "condition": null,
+  "name_keyword": "printer"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|تلفزيون سامسونج في الدقي": {
+  "category": null,
+  "brand": "Samsung",
+  "location": "Dokki",
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "TV"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|new nikon camera in zamalek under 800": {
+  "category": null,
+  "brand": "Nikon",
+  "location": "Zamalek",
+  "max_price": 800,
+  "condition": "New",
+  "name_keyword": "camera"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|عايز هدوم": {
+  "category": "ملابس",
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": null
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|electronics under 300": {
+  "category": "الكترونيات",
+  "brand": null,
+  "location": null,
+  "max_price": 300,
+  "condition": null,
+  "name_keyword": null
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|مروحة مستعملة": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "fan"
+ },
+ "entity|gemini-3.5-flash-lite|5e294ea9|تيشرت اديداس": {
+  "category": null,
+  "brand": "Adidas",
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "t-shirt"
+ },
+ "booking|gemini-3.5-flash-lite|1861f334|happy_path|0": {
+  "scenario_type": "happy_path",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5588.093499998649,
+  "transcript": [
+   {
+    "user": "عايز احجز ده",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من بكرة لحد بعده",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "توصيل",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "تمام! العنوان بالتفصيل إيه؟ (المدينة، الشارع، المحافظة)"
+   },
+   {
+    "user": "المعادي شارع 9",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "ممتاز! هأكد الطلب ده، تأكيد؟ (أيوه / لأ)"
+   },
+   {
+    "user": "ايوه",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite|1861f334|happy_path|1": {
+  "scenario_type": "happy_path",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5396.761700001662,
+  "transcript": [
+   {
+    "user": "عايز احجز ده",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من بكرة لحد بعده",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "توصيل",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "تمام! العنوان بالتفصيل إيه؟ (المدينة، الشارع، المحافظة)"
+   },
+   {
+    "user": "المعادي شارع 9",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "ممتاز! هأكد الطلب ده، تأكيد؟ (أيوه / لأ)"
+   },
+   {
+    "user": "ايوه",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite|1861f334|missing_info|2": {
+  "scenario_type": "missing_info",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5425.813599998946,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بكرة",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "لحد يوم الخميس",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "تمام",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite|1861f334|missing_info|3": {
+  "scenario_type": "missing_info",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 6312.060699998256,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بكرة",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "لحد يوم الخميس",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "تمام",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite|1861f334|api_fail|4": {
+  "scenario_type": "api_fail",
+  "outcome": "API_FAIL_CAUGHT",
+  "expected": "API_FAIL_CAUGHT",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 4829.708200002642,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "2026-12-26 to 2026-12-27",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "delivery",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "What's your delivery address? (city, street, governorate)"
+   },
+   {
+    "user": "Cairo St 1",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Sorry, something went wrong while confirming your order: Simulated failure"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite|1861f334|api_fail|5": {
+  "scenario_type": "api_fail",
+  "outcome": "API_FAIL_CAUGHT",
+  "expected": "API_FAIL_CAUGHT",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 6308.216900000843,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "2026-12-26 to 2026-12-27",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "delivery",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "What's your delivery address? (city, street, governorate)"
+   },
+   {
+    "user": "Cairo St 1",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Sorry, something went wrong while confirming your order: Simulated failure"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite|1861f334|user_cancel|6": {
+  "scenario_type": "user_cancel",
+  "outcome": "CANCELLED",
+  "expected": "CANCELLED",
+  "passed": true,
+  "turns": 4,
+  "latency_ms": 3384.0452000004007,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "tomorrow to next week",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "لا الغي",
+    "intent": "book_cancel",
+    "state": "CANCELLED",
+    "agent": "تم إلغاء الطلب بناء على رغبتك."
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite|1861f334|user_cancel|7": {
+  "scenario_type": "user_cancel",
+  "outcome": "CANCELLED",
+  "expected": "CANCELLED",
+  "passed": true,
+  "turns": 4,
+  "latency_ms": 3384.6395000000484,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "tomorrow to next week",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "لا الغي",
+    "intent": "book_cancel",
+    "state": "CANCELLED",
+    "agent": "تم إلغاء الطلب بناء على رغبتك."
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite|1861f334|invalid_inputs|8": {
+  "scenario_type": "invalid_inputs",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 6,
+  "latency_ms": 6809.116899999935,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بطيخ",
+    "intent": "out_of_scope",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من الاحد للاثنين",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "عجلة",
+    "intent": "search",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ Your booking has been confirmed! Order number: 999"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite|1861f334|invalid_inputs|9": {
+  "scenario_type": "invalid_inputs",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 6,
+  "latency_ms": 7133.478600000672,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بطيخ",
+    "intent": "search",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من الاحد للاثنين",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "عجلة",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ Your booking has been confirmed! Order number: 999"
+   }
+  ]
+ },
+ "resp|gemini-3.8-flash|c1d8a1f7|search|عايز كاميرا": {
+  "text": "موجود عندنا كاميرا Canon 5D بحالة جديدة، وسعر إيجارها 200 جنيه في اليوم."
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|3411110d22|عايز كاميرا": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash|c1d8a1f7|search|I need a laptop": {
+  "text": "We have a Dell XPS 13 available in used condition for 150 EGP per day. Let me know if you would like to book it!"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|bc85f234e2|I need a laptop": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash|c1d8a1f7|filter|كاميرا بأقل من 300 في المعادي": {
+  "text": "موجود كاميرا Sony A6000 في المعادي، حالتها مستعملة وسعر إيجارها 250 جنيه في اليوم."
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|55cb76462a|كاميرا بأقل من 300 في المعادي": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash|c1d8a1f7|recommend|إيه أحسن عجلة للمبتدئين؟": {
+  "text": "أنصحك جداً بعجلة **Trinx M100**، دي اختيار ممتاز ومريح جداً للمبتدئين، وحالتها جديدة تماماً وإيجارها 60 جنيه في اليوم. \n\nلو حابب تبدأ خطوات حجزها، قولي وأنا معاك على طول!"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|240611a7b1|إيه أحسن عجلة للمبتدئين؟": {
+  "relevance": 5,
+  "helpfulness": 4,
+  "completeness": 4
+ },
+ "resp|gemini-3.8-flash|c1d8a1f7|search|عايز خيمة": {
+  "text": "للأسف مفيش خيام متاحة للإيجار حالياً، بس أقدر أساعدك تدور على أي حاجة تانية محتاجها."
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|09c36db853|عايز خيمة": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash|c1d8a1f7|question|مين انت؟": {
+  "text": "أنا المساعد الذكي بتاعك في RentHub! دوري أساعدك تلاقي وتحجز أي حاجة محتاج تأجرها بكل سهولة وسرعة. \n\nودي الحاجات اللي أقدر أساعدك بيها:\n\n* 🔍 **البحث والتصفح:** أساعدك تلاقي أي منتج للإيجار (زي الكاميرات، اللابتوبات، العجل، أو المعدات) بالاسم، أو الماركة، أو منطقتك، وبالميزانية اللي تناسبك.\n* 🎯 **الترشيحات والفلترة:** أفلترلك المنتجات حسب السعر، الموقع، وحالتها، وأقدملك أفضل ترشيحات تناسب احتياجك وأقارنلك بينهم.\n* 📦 **الحجز المباشر من الشات:** أخلص معاك خطوات الإيجار كلها هنا؛ من تحديد مواعيد الحجز، واختيار طريقة الاستلام (توصيل أو استلام بنفسك)، لحد تأكيد الطلب.\n\nقولي، بتدور على حاجة معينة تأجرها النهاردة؟"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|4ae8da2a95|مين انت؟": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash|c1d8a1f7|question|what can you do?": {
+  "text": "I'm here to make renting whatever you need on RentHub as easy and smooth as possible! Here is what I can do for you:\n\n* 🔍 **Product Search & Browse:** Find rental items like cameras, laptops, bikes, or tools by name, brand, category, or location.\n* 🎯 **Filtering & Recommendations:** Narrow down options by price, condition (New/Used), or location, and give you personalized suggestions to match your needs.\n* 📦 **Direct Booking:** Walk you through renting directly right here in the chat—choosing dates, selecting delivery or pickup, and confirming your booking.\n\nJust let me know what you're looking to rent, and I'll be happy to help!"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|d1b535bbde|what can you do?": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash|c1d8a1f7|greet|hello": {
+  "text": "Hello! Welcome to RentHub. Great to have you here!"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|309bbfd70b|hello": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash|c1d8a1f7|greet|صباح الخير": {
+  "text": "صباح النور والجمال! أهلاً بيك، يومك سعيد يا رب."
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|8fba96fa3d|صباح الخير": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash|c1d8a1f7|out_of_scope|الطقس عامل ايه النهارده؟": {
+  "text": "أنا تخصصي أساعدك في تأجير المنتجات وحجزها على RentHub بس. لو محتاج تأجر أي حاجة أو تدور على منتج معين، أنا معاك وفي خدمتك!"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|44640f2358|الطقس عامل ايه النهارده؟": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|عايز كاميرا": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|I need a laptop": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|في دراجات عندكم؟": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|بنور على لابتوب": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|ايه المنتجات المتاحة عندكم؟": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|ايه المتاح؟": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|ارخص حاجة عندكم": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|looking for a camera": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|do you have bikes?": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|عايز شقة للايجار": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|محتاج فستان فرح": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|I want to rent a car": {
+  "intent": "book_initiate",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|show me available monitors": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|عندك سماعات؟": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|كاميرات ديجيتال": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|كاميرا بأقل من 200 جنيه في المعادي": {
+  "intent": "filter",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|laptop under 500": {
+  "intent": "filter",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|عجلة جديدة ب 100": {
+  "intent": "filter",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|used bikes in cairo": {
+  "intent": "filter",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|شقة في الرحاب": {
+  "intent": "filter",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|إيه أحسن كاميرا عندكم؟": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|what do you recommend for gaming?": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|انصحني بلابتوب للبرمجة": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|أفضل عجلة للاطفال": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|best camera for beginners": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|تقدر تساعدني إزاي؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|إيه دورك؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|إيه الفيتشرز اللي بتعملها؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|what can you do?": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|how can you help me?": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|مين انت؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|are you a bot?": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|بتعرف تعمل ايه": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|what are your capabilities?": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|كيف تستطيع مساعدتي": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|إيه هي Rental Hub؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|إزاي أبدأ أستخدم المنصة؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|إزاي أسحب فلوسي؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|هل أقدر أعرض منتجاتي للتأجير؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|إزاي المنصة بتحافظ على حقوق المؤجر والمستأجر؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|ازاي ممكن اجر علي المنصه": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|how do I charge my wallet?": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|is it safe to rent here?": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|كيف اضيف منتج": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|what is rental hub": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|كيفية الدفع": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|سالم عليكم": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|أهلاً": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|hello": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|hi": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|صباح الخير": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|good morning": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|مرحبا": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|hey there": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|مساء الخير": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|هلا": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|اجّرهولي": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|حجّزه ليا": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|rent this for me": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|خد الطلب": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|أجّره": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|I want to book it": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|book this": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|يلا نحجز": {
+  "intent": "book_initiate",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|احجز": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|تمام احجزه": {
+  "intent": "book_initiate",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|I'd like to rent it": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|اعمل اوردر": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|من 25 يونيو لـ 30 يونيو": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|delivery please": {
+  "intent": "book_continue",
+  "confidence": 0.99
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|المعادي شارع النصر": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|from tomorrow to sunday": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|توصيل": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|pickup": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|استلام": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|cairo": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|شارع 10": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|for 3 days": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|من يوم الاحد للخميس": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|هستلمه بنفسي": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|أيوه": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|yes": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|تمام": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|موافق": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|confirm": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|أيوة الغيه": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|sure": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|ok": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|يالا بينا": {
+  "intent": "book_confirm",
+  "confidence": 0.98
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|yes please": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|لأ": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|no": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|cancel": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|مش عايز": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|إلغاء": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|لا متلغيش": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|stop": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|I changed my mind": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|بلاش": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|لا شكرا": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|عايز أشوف طلباتي": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|إيه الأوردرات اللي حجزتها؟": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|عرض حجوزاتي الحالية": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|what orders did I rent?": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|my bookings": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|طلباتي": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|show my orders": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|حجوزاتي": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|الاوردرات بتاعتي": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|list my orders": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|عندكم بلايستيشن؟": {
+  "intent": "search",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|I'm looking for a drone": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|محتاج خيمة": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|any projectors available?": {
+  "intent": "search",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|لابتوب مستعمل تحت 3000": {
+  "intent": "filter",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|camera in Nasr City": {
+  "intent": "filter",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|new tent under 150": {
+  "intent": "filter",
+  "confidence": 0.99
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|فستان في اسكندرية": {
+  "intent": "filter",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|ترشحلي موبايل كويس للتصوير": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|which laptop is best for students?": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|إيه أنسب عجلة للمبتدئين؟": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|suggest a good camera for travel": {
+  "intent": "recommend",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|انت بتعمل ايه بالظبط؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|who are you?": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|ممكن تساعدني في ايه؟": {
+  "intent": "question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|what kind of things can you help with?": {
+  "intent": "question",
+  "confidence": 0.99
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|ازاي اشحن المحفظة؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|how does insurance work on the platform?": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|ازاي اعمل حساب على المنصة؟": {
+  "intent": "platform_question",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|can I list my camera for rent?": {
+  "intent": "platform_question",
+  "confidence": 0.99
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|ازيك": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|good evening": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|السلام عليكم ورحمة الله": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|hey": {
+  "intent": "greet",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|عايز احجز الكاميرا دي": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|I'll take it": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|احجزهولي لو سمحت": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|can you book this one for me?": {
+  "intent": "book_initiate",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|من 1 لـ 5 يناير": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|next friday to sunday": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|عايزه يوصلي": {
+  "intent": "book_continue",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_DATES|مدينة نصر شارع عباس العقاد": {
+  "intent": "book_continue",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|اه تمام اكد": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|go ahead": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|أكيد": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|yep, confirm it": {
+  "intent": "book_confirm",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|لا مش عايزه": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|never mind": {
+  "intent": "book_cancel",
+  "confidence": 0.95
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|الغي الحجز": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|AWAITING_CONFIRMATION|no thanks": {
+  "intent": "book_cancel",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|فين طلباتي؟": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|show me my rentals": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|عايز اعرف حجزت ايه": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|my order history": {
+  "intent": "view_orders",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|الجو عامل ايه بكرة؟": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|who won the match yesterday?": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|احكيلي نكتة": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|write me a poem about the sea": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|ايه عاصمة فرنسا؟": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "intent|gemini-3.5-flash-lite+thinking=low|0a3c6de8|IDLE|اعملي واجب الرياضيات": {
+  "intent": "out_of_scope",
+  "confidence": 1.0
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|عايز كاميرا كانون جديدة بأقل من 500 جنيه في المعادي": {
+  "category": null,
+  "brand": "Canon",
+  "location": "Maadi",
+  "max_price": 500,
+  "condition": "New",
+  "name_keyword": "camera"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|I need a used Dell laptop": {
+  "category": null,
+  "brand": "Dell",
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "laptop"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|دراجة اطفال للبيع": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "bike"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|شقة للايجار في الزمالك ب 1000": {
+  "category": null,
+  "brand": null,
+  "location": "Zamalek",
+  "max_price": 1000,
+  "condition": null,
+  "name_keyword": "apartment"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|سامسونج جلاكسي مستعمل": {
+  "category": null,
+  "brand": "Samsung",
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "mobile"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|camera lens under 200": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": 200,
+  "condition": null,
+  "name_keyword": "lens"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|عايز فستان سواريه": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "dress"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|ps5 controller in dokki": {
+  "category": null,
+  "brand": null,
+  "location": "Dokki",
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "controller"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|ارخص حاجة": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": null
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|اي منتج رخيص": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": null
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|شاشة lg 4k جديدة": {
+  "category": null,
+  "brand": "LG",
+  "location": null,
+  "max_price": null,
+  "condition": "New",
+  "name_keyword": "TV"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|apple watch used": {
+  "category": null,
+  "brand": "Apple",
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "watch"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|موبايل ايفون ب 300 في مدينة نصر": {
+  "category": null,
+  "brand": "Apple",
+  "location": "Nasr City",
+  "max_price": 300,
+  "condition": null,
+  "name_keyword": "mobile"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|خيمة سفاري ب 150": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": 150,
+  "condition": null,
+  "name_keyword": "tent"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|عربية تويوتا": {
+  "category": null,
+  "brand": "Toyota",
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "car"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|used rolex watch": {
+  "category": null,
+  "brand": "rolex",
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "watch"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|شقة مفروشة في الاسكندرية": {
+  "category": null,
+  "brand": null,
+  "location": "Alexandria",
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "apartment"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|كاميرا سوني": {
+  "category": null,
+  "brand": "Sony",
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "camera"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|دراجة بي ام اكس": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "bike"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|ميكروفون بويا مستعمل": {
+  "category": null,
+  "brand": "Boya",
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "microphone"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|لابتوب لينوفو مستعمل في مدينة نصر": {
+  "category": null,
+  "brand": "Lenovo",
+  "location": "Nasr City",
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "laptop"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|drone under 1000": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": 1000,
+  "condition": null,
+  "name_keyword": "drone"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|عايز سماعة سوني جديدة": {
+  "category": null,
+  "brand": "Sony",
+  "location": null,
+  "max_price": null,
+  "condition": "New",
+  "name_keyword": "headphone"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|طابعة اتش بي بأقل من 400": {
+  "category": null,
+  "brand": "HP",
+  "location": null,
+  "max_price": 400,
+  "condition": null,
+  "name_keyword": "printer"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|تلفزيون سامسونج في الدقي": {
+  "category": null,
+  "brand": "Samsung",
+  "location": "Dokki",
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "TV"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|new nikon camera in zamalek under 800": {
+  "category": null,
+  "brand": "Nikon",
+  "location": "Zamalek",
+  "max_price": 800,
+  "condition": "New",
+  "name_keyword": "camera"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|عايز هدوم": {
+  "category": "ملابس",
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": null
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|electronics under 300": {
+  "category": "الكترونيات",
+  "brand": null,
+  "location": null,
+  "max_price": 300,
+  "condition": null,
+  "name_keyword": null
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|مروحة مستعملة": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "fan"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|تيشرت اديداس": {
+  "category": null,
+  "brand": "Adidas",
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "t-shirt"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|كرسي مكتب مستعمل": {
+  "category": null,
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "chair"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|عايز بروجيكتور ابسون": {
+  "category": null,
+  "brand": "Epson",
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "projector"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|gaming laptop under 2000 in heliopolis": {
+  "category": null,
+  "brand": null,
+  "location": "Heliopolis",
+  "max_price": 2000,
+  "condition": null,
+  "name_keyword": "laptop"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|دريل بوش جديد": {
+  "category": null,
+  "brand": "Bosch",
+  "location": null,
+  "max_price": null,
+  "condition": "New",
+  "name_keyword": "drill"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|عجلة جبلي في مدينة نصر بأقل من 80": {
+  "category": null,
+  "brand": null,
+  "location": "Nasr City",
+  "max_price": 80,
+  "condition": null,
+  "name_keyword": "bike"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|used sony playstation": {
+  "category": null,
+  "brand": "Sony",
+  "location": null,
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "playstation"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|فستان سهرة مستعمل في الزمالك": {
+  "category": null,
+  "brand": null,
+  "location": "Zamalek",
+  "max_price": null,
+  "condition": "Used",
+  "name_keyword": "dress"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|عايز لعب": {
+  "category": "الالعاب",
+  "brand": null,
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": null
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|كاميرا جو برو": {
+  "category": null,
+  "brand": "GoPro",
+  "location": null,
+  "max_price": null,
+  "condition": null,
+  "name_keyword": "camera"
+ },
+ "entity|gemini-3.5-flash-lite+thinking=low|e2d7ed8f|خلاط مولينكس ب 120": {
+  "category": null,
+  "brand": "Moulinex",
+  "location": null,
+  "max_price": 120,
+  "condition": null,
+  "name_keyword": "blender"
+ },
+ "booking|gemini-3.5-flash-lite+thinking=low|1861f334|happy_path|0": {
+  "scenario_type": "happy_path",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5775.327200000902,
+  "transcript": [
+   {
+    "user": "عايز احجز ده",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من بكرة لحد بعده",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "توصيل",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "تمام! العنوان بالتفصيل إيه؟ (المدينة، الشارع، المحافظة)"
+   },
+   {
+    "user": "المعادي شارع 9",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "ممتاز! هأكد الطلب ده، تأكيد؟ (أيوه / لأ)"
+   },
+   {
+    "user": "ايوه",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite+thinking=low|1861f334|happy_path|1": {
+  "scenario_type": "happy_path",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5383.3208000032755,
+  "transcript": [
+   {
+    "user": "عايز احجز ده",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من بكرة لحد بعده",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "توصيل",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "تمام! العنوان بالتفصيل إيه؟ (المدينة، الشارع، المحافظة)"
+   },
+   {
+    "user": "المعادي شارع 9",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "ممتاز! هأكد الطلب ده، تأكيد؟ (أيوه / لأ)"
+   },
+   {
+    "user": "ايوه",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite+thinking=low|1861f334|missing_info|2": {
+  "scenario_type": "missing_info",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 4929.416299997683,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بكرة",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "لحد يوم الخميس",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "تمام",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite+thinking=low|1861f334|missing_info|3": {
+  "scenario_type": "missing_info",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5824.56490000186,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بكرة",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "لحد يوم الخميس",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "تمام",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ تم تسجيل طلبك بنجاح! رقم الطلب: 999"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite+thinking=low|1861f334|api_fail|4": {
+  "scenario_type": "api_fail",
+  "outcome": "API_FAIL_CAUGHT",
+  "expected": "API_FAIL_CAUGHT",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5209.649600001285,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "2026-12-26 to 2026-12-27",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "delivery",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "What's your delivery address? (city, street, governorate)"
+   },
+   {
+    "user": "Cairo St 1",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Sorry, something went wrong while confirming your order: Simulated failure"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite+thinking=low|1861f334|api_fail|5": {
+  "scenario_type": "api_fail",
+  "outcome": "API_FAIL_CAUGHT",
+  "expected": "API_FAIL_CAUGHT",
+  "passed": true,
+  "turns": 5,
+  "latency_ms": 5154.5226000016555,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "2026-12-26 to 2026-12-27",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "delivery",
+    "intent": "book_continue",
+    "state": "AWAITING_ADDRESS",
+    "agent": "What's your delivery address? (city, street, governorate)"
+   },
+   {
+    "user": "Cairo St 1",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Sorry, something went wrong while confirming your order: Simulated failure"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite+thinking=low|1861f334|user_cancel|6": {
+  "scenario_type": "user_cancel",
+  "outcome": "CANCELLED",
+  "expected": "CANCELLED",
+  "passed": true,
+  "turns": 4,
+  "latency_ms": 3711.9290999980876,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "tomorrow to next week",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "لا الغي",
+    "intent": "book_cancel",
+    "state": "CANCELLED",
+    "agent": "تم إلغاء الطلب بناء على رغبتك."
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite+thinking=low|1861f334|user_cancel|7": {
+  "scenario_type": "user_cancel",
+  "outcome": "CANCELLED",
+  "expected": "CANCELLED",
+  "passed": true,
+  "turns": 4,
+  "latency_ms": 3626.158099999884,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "tomorrow to next week",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "Would you prefer to pick it up yourself (Pickup) or have it delivered to you (Delivery)?"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "لا الغي",
+    "intent": "book_cancel",
+    "state": "CANCELLED",
+    "agent": "تم إلغاء الطلب بناء على رغبتك."
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite+thinking=low|1861f334|invalid_inputs|8": {
+  "scenario_type": "invalid_inputs",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 6,
+  "latency_ms": 6661.556199996994,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بطيخ",
+    "intent": "out_of_scope",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من الاحد للاثنين",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "عجلة",
+    "intent": "search",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ Your booking has been confirmed! Order number: 999"
+   }
+  ]
+ },
+ "booking|gemini-3.5-flash-lite+thinking=low|1861f334|invalid_inputs|9": {
+  "scenario_type": "invalid_inputs",
+  "outcome": "CONFIRMED",
+  "expected": "CONFIRMED",
+  "passed": true,
+  "turns": 6,
+  "latency_ms": 6808.703399998194,
+  "transcript": [
+   {
+    "user": "احجز",
+    "intent": "book_initiate",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "بطيخ",
+    "intent": "out_of_scope",
+    "state": "AWAITING_DATES",
+    "agent": "تمام! محتاج تأجره من إمتى لإمتى بالظبط؟ (مثلاً: من بكره لمدة 3 أيام، أو من 15 مايو لـ 18 مايو)"
+   },
+   {
+    "user": "من الاحد للاثنين",
+    "intent": "book_continue",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "عجلة",
+    "intent": "search",
+    "state": "AWAITING_DELIVERY_METHOD",
+    "agent": "تحب تستلم المنتج بنفسك (Pickup) ولا يوصلك لحد عندك (Delivery)؟"
+   },
+   {
+    "user": "pickup",
+    "intent": "book_continue",
+    "state": "AWAITING_CONFIRMATION",
+    "agent": "Great! Let me confirm your order. Confirm? (yes / no)"
+   },
+   {
+    "user": "yes",
+    "intent": "book_confirm",
+    "state": "CONFIRMED",
+    "agent": "✅ Your booking has been confirmed! Order number: 999"
+   }
+  ]
+ },
+ "resp|gemini-3.8-flash+thinking=low|c1d8a1f7|search|عايز كاميرا": {
+  "text": "أهلاً بك! متاح عندنا كاميرا **Canon 5D** بحالة جديدة، وسعر إيجارها 200 جنيه في اليوم. لو حابب تحجزها أو تعرف تفاصيل أكتر عنها، أنا معاك!"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|93b9eb3ed1|عايز كاميرا": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash+thinking=low|c1d8a1f7|search|I need a laptop": {
+  "text": "We have a Dell XPS 13 available for rent at 150 EGP per day. It's in used condition and ready to go if you'd like to book it!"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|b13242e860|I need a laptop": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash+thinking=low|c1d8a1f7|filter|كاميرا بأقل من 300 في المعادي": {
+  "text": "لقيتلك كاميرا Sony A6000 حالتها مستعملة، وإيجارها 250 جنيه في اليوم وموجودة في المعادي، على طلبك بالظبط. تحب تحجزها؟"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|4c7d36184b|كاميرا بأقل من 300 في المعادي": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash+thinking=low|c1d8a1f7|recommend|إيه أحسن عجلة للمبتدئين؟": {
+  "text": "أنصحك جداً بعجلة **Trinx M100**، دي ممتازة ومريحة جداً للمبتدئين في ركوب العجل، وحالتها جديدة تماماً (New) وسعر إيجارها 60 جنيه في اليوم. \n\n(وفيه برضه عجلة BMX Kids بـ 40 جنيه في اليوم بس دي مناسبة أكتر للأطفال ومستعملة). \n\nلو عجبتك الـ Trinx تحب نبدأ في إجراءات حجزها؟"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|77c7b2abcc|إيه أحسن عجلة للمبتدئين؟": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash+thinking=low|c1d8a1f7|search|عايز خيمة": {
+  "text": "للأسف مفيش خيام متاحة للإيجار حالياً، تحب أدورلك على حاجة تانية تساعدك في رحلتك؟"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|898def7c5a|عايز خيمة": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash+thinking=low|c1d8a1f7|question|مين انت؟": {
+  "text": "أهلاً بيك! أنا مساعدك الذكي في RentHub، موجود هنا عشان أسهل عليك تجربة الإيجار من الألف للياء. \n\nأقدر أساعدك في كذا حاجة:\n- 🔍 **البحث وتصفح المنتجات:** أدورلك على أي حاجة محتاج تأجرها زي الكاميرات، اللابتوبات، العجل، أو المعدات بالاسم، السعر، أو المكان.\n- 🎯 **ترشيحات وفلترة:** أرشحلك أفضل الخيارات اللي تناسب ميزانيتك واحتياجاتك وأقارنلك بينهم.\n- 📦 **حجز مباشر وسريع:** أساعدك تحجز المنتج اللي تختاره، نحدد مواعيد الإيجار، طريقة الاستلام (توصيل أو استلام بنفسك)، وأأكدلك الحجز علطول من الشات هنا.\n\nقولي، بتدور تأجر إيه النهاردة؟"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|d3937b3f2b|مين انت؟": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash+thinking=low|c1d8a1f7|question|what can you do?": {
+  "text": "I'm here to help you find and rent whatever you need on RentHub! Here is what I can do for you:\n\n• 🔍 **Product Search & Browse:** Help you find rental items like cameras, laptops, tools, bikes, and more by category, brand, or location.  \n• 🎯 **Filtering & Recommendations:** Narrow down options by price, location, or condition (New/Used), and give you personalized suggestions.  \n• 📅 **Direct Booking:** Guide you step-by-step through renting an item right here in the chat—from picking your dates and delivery method to confirming your order.\n\nWhat are you looking to rent today?"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|19e6b99355|what can you do?": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash+thinking=low|c1d8a1f7|greet|hello": {
+  "text": "Hello! Welcome to RentHub. How are you doing today?"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|2f1ab1b1cf|hello": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash+thinking=low|c1d8a1f7|greet|صباح الخير": {
+  "text": "صباح الورد والفل! يا رب يومك يكون جميل وسعيد."
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|1d193a4a1f|صباح الخير": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ },
+ "resp|gemini-3.8-flash+thinking=low|c1d8a1f7|out_of_scope|الطقس عامل ايه النهارده؟": {
+  "text": "والله ماليش في أخبار الطقس، تخصصي هو الإيجار على RentHub! أقدر أساعدك تدور على أي منتج محتاجه للإيجار، أرشحلك الأنسب، أو أساعدك تحجزه فوراً. تحب تأجر حاجة معينة النهارده؟"
+ },
+ "judge|qwen/qwen3.8-27b|f5551968|3d6a21a4be|الطقس عامل ايه النهارده؟": {
+  "relevance": 5,
+  "helpfulness": 5,
+  "completeness": 5
+ }
+}

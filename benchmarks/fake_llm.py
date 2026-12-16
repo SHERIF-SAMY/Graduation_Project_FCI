@@ -1,4 +1,4 @@
-"""Replace Groq with a fake LLM that has fixed, realistic latency.
+"""Replace the LLM (Groq or Gemini) with a fake one that has fixed, realistic latency.
 
 Why: the Groq free tier allows 8,000 tokens/minute per model, and one /chat uses ~3-4k,
 so any concurrent load test against real Groq measures 429 back-off, not our code.
@@ -14,6 +14,7 @@ import time
 
 from langchain_core.messages import AIMessage
 from langchain_core.outputs import ChatGeneration, ChatResult
+from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_groq import ChatGroq
 
 LATENCY_S = {"intent": 0.4, "entities": 0.6, "response": 1.0, "other": 0.6}
@@ -58,5 +59,6 @@ async def _agenerate(self, messages, stop=None, run_manager=None, **kwargs):
 
 
 def install() -> None:
-    ChatGroq._generate = _generate
-    ChatGroq._agenerate = _agenerate
+    for cls in (ChatGroq, ChatGoogleGenerativeAI):  # whichever LLM_PROVIDER selects
+        cls._generate = _generate
+        cls._agenerate = _agenerate

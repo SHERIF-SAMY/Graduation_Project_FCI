@@ -1,8 +1,28 @@
-query,intent,response,relevance,helpfulness,completeness,passed_rules,avg_score
-عايز كاميرا,search,عايز كاميرا؟ عندنا Canon 5D جديدة ب 200 جنيه لليوم.,3,3,3,True,3.0
-مين انت؟,question,"""أنا مساعد مبيعات في تطبيق RentHub، وانا هنا لأساعدك في ايجاد أفضل منتجات الإيجار حسب احتياجاتك. تقدر تسألني على اي سؤال عن المنتجات أو كيفية الحجز، وانا هساعدك بأفضل طريقة ممكنة. يمكنني أن أقدم لك الخدمات التالية:
-* 🔍 بحث وتصفح المنتجات
-* 📈 ترشيحات وتحديد المنتجات حسب السعر والموقع والحالة
-* 📅 حجز المنتجات بشكل مباشر""",3,3,3,True,3.0
-ازاي اسحب فلوسي؟,platform_question,"""أهلاً بيك، لو عندك أي استفسار عن كيفية سحب فلوسك من المنصة، ممكن تسألني وأساعدك بأي طريقة ممكنة.""",3,3,3,True,3.0
-hello,greet,Hello! 😊 It's nice to meet you. How are you today?,3,3,3,True,3.0
+query,intent,response,relevance,helpfulness,completeness,rule_non_empty,rule_no_error_text,rule_same_language,rule_mentions_product,passed_rules,avg_score
+عايز كاميرا,search,أهلاً بك! متاح عندنا كاميرا **Canon 5D** بحالة جديدة، وسعر إيجارها 200 جنيه في اليوم. لو حابب تحجزها أو تعرف تفاصيل أكتر عنها، أنا معاك!,5,5,5,True,True,True,True,True,5.0
+I need a laptop,search,We have a Dell XPS 13 available for rent at 150 EGP per day. It's in used condition and ready to go if you'd like to book it!,5,5,5,True,True,True,True,True,5.0
+كاميرا بأقل من 300 في المعادي,filter,لقيتلك كاميرا Sony A6000 حالتها مستعملة، وإيجارها 250 جنيه في اليوم وموجودة في المعادي، على طلبك بالظبط. تحب تحجزها؟,5,5,5,True,True,True,True,True,5.0
+إيه أحسن عجلة للمبتدئين؟,recommend,"أنصحك جداً بعجلة **Trinx M100**، دي ممتازة ومريحة جداً للمبتدئين في ركوب العجل، وحالتها جديدة تماماً (New) وسعر إيجارها 60 جنيه في اليوم. 
+
+(وفيه برضه عجلة BMX Kids بـ 40 جنيه في اليوم بس دي مناسبة أكتر للأطفال ومستعملة). 
+
+لو عجبتك الـ Trinx تحب نبدأ في إجراءات حجزها؟",5,5,5,True,True,True,True,True,5.0
+عايز خيمة,search,للأسف مفيش خيام متاحة للإيجار حالياً، تحب أدورلك على حاجة تانية تساعدك في رحلتك؟,5,5,5,True,True,True,True,True,5.0
+مين انت؟,question,"أهلاً بيك! أنا مساعدك الذكي في RentHub، موجود هنا عشان أسهل عليك تجربة الإيجار من الألف للياء. 
+
+أقدر أساعدك في كذا حاجة:
+- 🔍 **البحث وتصفح المنتجات:** أدورلك على أي حاجة محتاج تأجرها زي الكاميرات، اللابتوبات، العجل، أو المعدات بالاسم، السعر، أو المكان.
+- 🎯 **ترشيحات وفلترة:** أرشحلك أفضل الخيارات اللي تناسب ميزانيتك واحتياجاتك وأقارنلك بينهم.
+- 📦 **حجز مباشر وسريع:** أساعدك تحجز المنتج اللي تختاره، نحدد مواعيد الإيجار، طريقة الاستلام (توصيل أو استلام بنفسك)، وأأكدلك الحجز علطول من الشات هنا.
+
+قولي، بتدور تأجر إيه النهاردة؟",5,5,5,True,True,True,True,True,5.0
+what can you do?,question,"I'm here to help you find and rent whatever you need on RentHub! Here is what I can do for you:
+
+• 🔍 **Product Search & Browse:** Help you find rental items like cameras, laptops, tools, bikes, and more by category, brand, or location.  
+• 🎯 **Filtering & Recommendations:** Narrow down options by price, location, or condition (New/Used), and give you personalized suggestions.  
+• 📅 **Direct Booking:** Guide you step-by-step through renting an item right here in the chat—from picking your dates and delivery method to confirming your order.
+
+What are you looking to rent today?",5,5,5,True,True,True,True,True,5.0
+hello,greet,Hello! Welcome to RentHub. How are you doing today?,5,5,5,True,True,True,True,True,5.0
+صباح الخير,greet,صباح الورد والفل! يا رب يومك يكون جميل وسعيد.,5,5,5,True,True,True,True,True,5.0
+الطقس عامل ايه النهارده؟,out_of_scope,والله ماليش في أخبار الطقس، تخصصي هو الإيجار على RentHub! أقدر أساعدك تدور على أي منتج محتاجه للإيجار، أرشحلك الأنسب، أو أساعدك تحجزه فوراً. تحب تأجر حاجة معينة النهارده؟,5,5,5,True,True,True,True,True,5.0
